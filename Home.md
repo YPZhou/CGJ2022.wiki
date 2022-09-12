@@ -7,14 +7,14 @@
 
 #### 项目结构
   * Assets目录下包含Plugins, Prefabs, Resources, Scenes, 以及Scripts等5个文件夹，项目文件按类型存放在指定文件夹中。
-    * Plugins文件夹存放 **[BitButter CORE V2框架](http://gitee.com/zhouyunpeng/bitbutter_core_v2)** 的dll文件，及其他需要导入项目的第三方库文件；
+    * Plugins文件夹存放 **[BitButter CORE V2框架](https://github.com/YPZhou/BitButterCORE.V2)** 的dll文件，及其他需要导入项目的第三方库文件；
     * Prefabs文件夹存放项目的所有预制体，当预制体数量较多时，可以在Prefabs文件夹中创建子文件夹；
     * Resources文件夹存放项目的所有美术与音乐资产；
     * Scenes文件夹存放项目的场景文件，SampleScene仅用于提供开发示例，在实际开发时会使用全新的场景文件；
     * Scripts文件夹存放项目的所有代码文件，Scripts文件夹下通常会创建子文件夹分类存放代码文件。
 
 #### 模块划分
-  * 项目的代码及资产可大致分为静态与动态2部分。静态部分是指在游戏运行过程中不会创建或删除GameObject，相对固定的部分，例如背景图片，各种管理器代码等。动态部分是指需要在游戏运行过程中进行GameObject创建与删除的部分，例如玩家手牌，场景中的士兵等。动态部分的底层逻辑由 **[BitButter CORE V2框架](http://gitee.com/zhouyunpeng/bitbutter_core_v2)** 实现。
+  * 项目的代码及资产可大致分为静态与动态2部分。静态部分是指在游戏运行过程中不会创建或删除GameObject，相对固定的部分，例如背景图片，各种管理器代码等。动态部分是指需要在游戏运行过程中进行GameObject创建与删除的部分，例如玩家手牌，场景中的士兵等。动态部分的底层逻辑由 **[BitButter CORE V2框架](https://github.com/YPZhou/BitButterCORE.V2)** 实现。
   * 项目的动态部分可分为数据Data，视图View，场景管理SceneManagement，以及预制体Prefab等4个模块。
 
 ##### 数据模块
