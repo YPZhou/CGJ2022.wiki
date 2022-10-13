@@ -40,7 +40,7 @@
   * 预制体是游戏动态部分的模板，通常需要添加1个视图模块中实现的BaseViewObject子类作为控制脚本，可参考项目中Assets/Prefabs文件夹下的TestViewObject预制体。
   * 预制体应实现展示单个动态GameObject所需的所有可视元素，如Sprite图片，UI元素等。由BaseViewObject子类负责查询并操作这些可视元素。
 
-#### 声音管理器
+##### 声音管理器
   * 声音管理器的主要功能已经完成，参看Assets/Scripts/SoundManagement文件夹下的SoundManagement类。
   * 声音管理器提供播放声音及设置音量的全局静态接口，这些接口可以在任何代码中直接调用，代码中不需要额外维护声音管理器的引用，参看Assets/Scripts文件夹下的Test类。
   * SoundManagement类继承自MonoBehaviour，需要在一开始就被添加到场景中的某个GameObject上。在该GameObject上，或其子GameObject上添加Audio Source组件，声音管理器会自动检测到这些Audio Source并创建索引。可以创建多个子GameObject，并在每个子GameObject添加不同类型的Audio Source组件，以更好地管理项目中的声音。
